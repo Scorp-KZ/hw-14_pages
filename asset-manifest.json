@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/hw-14_pages/static/css/main.a4ef1561.css",
+    "main.js": "/hw-14_pages/static/js/main.d6f0adf3.js",
+    "index.html": "/hw-14_pages/index.html",
+    "main.a4ef1561.css.map": "/hw-14_pages/static/css/main.a4ef1561.css.map",
+    "main.d6f0adf3.js.map": "/hw-14_pages/static/js/main.d6f0adf3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a4ef1561.css",
+    "static/js/main.d6f0adf3.js"
+  ]
+}
